@@ -127,7 +127,7 @@
     "https://raw.githubusercontent.com/derrickmga/tayari/home-sorted-2026-12/home-sorted-2026-12/jpg/S3_ChipIn.jpg"
    ],
    "alt": "School fees? Everyone chips in. Start a Chip In in Uza.",
-   "scheduled_in_buffer": false
+   "scheduled_in_buffer": true
   },
   {
    "dueAt": "2026-12-21T16:00:00+00:00",
@@ -138,7 +138,7 @@
     "https://raw.githubusercontent.com/derrickmga/tayari/home-sorted-2026-12/home-sorted-2026-12/jpg/S4_Tayari.jpg"
    ],
    "alt": "Tayari on WhatsApp. Just type Pay for me.",
-   "scheduled_in_buffer": false
+   "scheduled_in_buffer": true
   },
   {
    "dueAt": "2026-12-23T16:00:00+00:00",
@@ -149,7 +149,7 @@
     "https://raw.githubusercontent.com/derrickmga/tayari/home-sorted-2026-12/home-sorted-2026-12/jpg/S6_Gift.jpg"
    ],
    "alt": "Birthday back home? Send something useful.",
-   "scheduled_in_buffer": false
+   "scheduled_in_buffer": true
   },
   {
    "dueAt": "2026-12-24T16:00:00+00:00",
@@ -160,7 +160,7 @@
     "https://raw.githubusercontent.com/derrickmga/tayari/home-sorted-2026-12/home-sorted-2026-12/jpg/S5_Connect.jpg"
    ],
    "alt": "KMG Connect. Hear their voice. Every week.",
-   "scheduled_in_buffer": false
+   "scheduled_in_buffer": true
   },
   {
    "dueAt": "2026-12-27T18:00:00+00:00",
@@ -171,7 +171,7 @@
     "https://raw.githubusercontent.com/derrickmga/tayari/home-sorted-2026-12/home-sorted-2026-12/jpg/S2_PayForMe.jpg"
    ],
    "alt": "They ask. You pay. It lands. Pay for Me in Uza.",
-   "scheduled_in_buffer": false
+   "scheduled_in_buffer": true
   },
   {
    "dueAt": "2026-12-29T18:00:00+00:00",
